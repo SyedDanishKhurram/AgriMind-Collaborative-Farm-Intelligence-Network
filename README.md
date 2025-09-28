@@ -1,0 +1,1 @@
+# AgriMind-Collaborative-Farm-Intelligence-Network
